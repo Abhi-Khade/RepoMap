@@ -19,6 +19,16 @@ Built by **AbhiKhade** · **v0.9 public beta** · MIT licensed
 
 The interface uses a charcoal palette and muted amber, green, lavender and silver nodes. Connections follow their nodes as the force-directed graph moves.
 
+## Screenshots
+
+Explore the Routivell Android project in RepoMap. Select a screenshot to open it at full size.
+
+| Repository overview | Fullscreen graph |
+| :---: | :---: |
+| [![3D graph alongside the file explorer and repository statistics](assets/repository-overview-3d.webp)](assets/repository-overview-3d.webp) | [![Expanded graph showing connections between Kotlin files](assets/fullscreen-dependency-graph.webp)](assets/fullscreen-dependency-graph.webp) |
+| **Source preview and impact radius** | **Image preview** |
+| [![OnboardingIcons.kt source preview with 14 potentially affected files](assets/source-preview-impact-radius.webp)](assets/source-preview-impact-radius.webp) | [![Preview of welcome-light.png beside its selected node](assets/image-asset-preview.webp)](assets/image-asset-preview.webp) |
+
 ## Quick start
 
 **Requirements:** Python **3.9+**, a modern desktop browser, and a local project directory. Python must be on your PATH. No third-party Python packages are needed.
